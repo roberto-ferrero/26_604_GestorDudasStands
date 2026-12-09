@@ -1,0 +1,12 @@
+{
+  "name": "roberto-ferrero/gestor-dudas-stands",
+  "description": "Gestión de consultas técnicas del configurador de stands",
+  "require": {
+    "php": ">=8.1",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*",
+    "ext-mbstring": "*",
+    "ext-dom": "*",
+    "dompdf/dompdf": "3.1.6"
+  }
+}
