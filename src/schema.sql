@@ -38,6 +38,6 @@ CREATE TABLE IF NOT EXISTS sd_files (
   UNIQUE KEY sd_version(asset_id,version), FOREIGN KEY(doubt_id) REFERENCES sd_doubts(id),
   FOREIGN KEY(asset_id) REFERENCES sd_assets(id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
-INSERT IGNORE INTO sd_bases(name) VALUES ('Gartner_platinum_new'),('OCT_350x300_h293_23');
+INSERT IGNORE INTO sd_bases(name) VALUES ('Gartner_platinum_new'),('OCT_350x300_h293_23'),('Base 3ra');
 INSERT IGNORE INTO sd_settings(name,value) VALUES ('next',1);
 INSERT IGNORE INTO sd_settings(name,value) VALUES ('schema',1);
